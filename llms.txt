@@ -1,0 +1,29 @@
+# FleetGoo 文档中心
+
+> FleetGoo 车联网（车队管理）SaaS 平台的产品文档中心。提供中文（zh-cn）、英文（en-us）、葡萄牙语（pt-br）、越南语（vi）多语言文档。
+
+## 平台文档（中文）
+
+- [快速入门](zh-cn/platform/quickstart.md): 平台快速入门
+- [功能介绍](zh-cn/platform/features.md): 平台功能模块说明（设备管理、报表、车辆监控、主动安全等）
+- [使用指南](zh-cn/platform/guide.md): 平台使用指南
+- [常见问题](zh-cn/platform/faq.md): 常见问题解答
+
+## 技术标准（中文，适合 AI 检索）
+
+- [技术标准总览](zh-cn/dev/standards/README.md): JT/T 道路运输车辆卫星定位系统标准体系一览
+- [JT/T 808-2019 终端通信协议及数据格式](zh-cn/dev/standards/jtt-808-2019.md): 终端↔企业平台通讯协议（现行版本）
+- [JT/T 808-2011 终端通讯协议及数据格式](zh-cn/dev/standards/jtt-808-2011.md): 终端↔企业平台通讯协议（历史版本）
+- [JT/T 1078-2016 视频通信协议](zh-cn/dev/standards/jtt-1078-2016.md): 视频终端↔视频平台通讯协议
+- [JT/T 1077-2016 视频平台技术要求](zh-cn/dev/standards/jtt-1077-2016.md): 视频平台功能与技术指标
+- [JT/T 794-2019 车载终端技术要求](zh-cn/dev/standards/jtt-794-2019.md): 车载终端功能标准
+- [JT/T 796-2011 平台技术要求](zh-cn/dev/standards/jtt-796-2011.md): 软件平台功能标准
+- [JT/T 809-2011 平台数据交换](zh-cn/dev/standards/jtt-809-2011.md): 企业平台↔政府监管平台数据交换
+
+## 产品手册
+
+- [D501 产品手册](zh-cn/products/D501.md): D501 车联网记录仪（ADAS/DMS 车载终端）
+
+## 下载中心
+
+- [终端协议](zh-cn/downloads/protocols.md): JT/T 标准原文 PDF 下载

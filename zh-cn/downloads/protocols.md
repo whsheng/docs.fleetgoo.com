@@ -16,3 +16,16 @@
 [JTT 1077-2016 道路运输车辆卫星定位系统 视频平台技术要求](https://mgholiday.oss-cn-shenzhen.aliyuncs.com/fleetgoo/docs/JTT%201077-2016%20%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E5%8D%AB%E6%98%9F%E5%AE%9A%E4%BD%8D%E7%B3%BB%E7%BB%9F%20%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%E6%8A%80%E6%9C%AF%E8%A6%81%E6%B1%82.pdf)
 
 [JTT 1078-2016 道路运输车辆卫星定位系统 视频终端通讯协议](https://mgholiday.oss-cn-shenzhen.aliyuncs.com/fleetgoo/docs/JTT%201078-2016%20%E9%81%93%E8%B7%AF%E8%BF%90%E8%BE%93%E8%BD%A6%E8%BE%86%E5%8D%AB%E6%98%9F%E5%AE%9A%E4%BD%8D%E7%B3%BB%E7%BB%9F%20%E8%A7%86%E9%A2%91%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE.pdf)
+
+### 在线阅读（Markdown 版，适合 AI 检索）
+
+以上标准已提供 Markdown 结构化版本，便于开发者与 AI Agent 在线阅读与检索：
+
+- [技术标准总览](zh-cn/dev/standards/README.md)
+- [JT/T 808-2019 终端通信协议及数据格式](zh-cn/dev/standards/jtt-808-2019.md)
+- [JT/T 808-2011 终端通讯协议及数据格式](zh-cn/dev/standards/jtt-808-2011.md)
+- [JT/T 1078-2016 视频通信协议](zh-cn/dev/standards/jtt-1078-2016.md)
+- [JT/T 1077-2016 视频平台技术要求](zh-cn/dev/standards/jtt-1077-2016.md)
+- [JT/T 794-2019 车载终端技术要求](zh-cn/dev/standards/jtt-794-2019.md)
+- [JT/T 796-2011 平台技术要求](zh-cn/dev/standards/jtt-796-2011.md)
+- [JT/T 809-2011 平台数据交换](zh-cn/dev/standards/jtt-809-2011.md)
