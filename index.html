@@ -68,17 +68,26 @@
                 meta[line.slice(0, i).trim()] = line.slice(i + 1).trim().replace(/^["']|["']$/g, '');
               }
             });
-            if (!meta.standard) return content;
-            var html = '<div class="standard-meta">' +
-              '<div class="sm-head"><span class="sm-badge">行业标准</span>' +
-              '<span class="sm-no">' + esc(meta.standard) + '</span></div>' +
-              row('标题', meta.title) +
-              '<div class="sm-row"><span class="sm-label">发布</span><span class="sm-value">' + esc(meta.issued || '') + '</span>' +
-              '<span class="sm-label sm-label--gap">实施</span><span class="sm-value">' + esc(meta.effective || '') + '</span></div>' +
-              row('来源', meta.source) +
-              row('整理', meta.author) +
-              row('格式', meta.format, 'sm-row--muted') +
-              '</div>';
+            var hasFields = Object.keys(meta).length > 0;
+            if (!hasFields) return content;
+            var html = '<div class="standard-meta">';
+            if (meta.standard) {
+              html += '<div class="sm-head"><span class="sm-badge">行业标准</span>' +
+                '<span class="sm-no">' + esc(meta.standard) + '</span></div>' +
+                row('标题', meta.title) +
+                '<div class="sm-row"><span class="sm-label">发布</span><span class="sm-value">' + esc(meta.issued || '') + '</span>' +
+                '<span class="sm-label sm-label--gap">实施</span><span class="sm-value">' + esc(meta.effective || '') + '</span></div>' +
+                row('来源', meta.source) +
+                row('整理', meta.author) +
+                row('格式', meta.format, 'sm-row--muted');
+            } else {
+              html += '<div class="sm-head"><span class="sm-badge sm-badge--doc">文档</span>' +
+                (meta.title ? '<span class="sm-no">' + esc(meta.title) + '</span>' : '') + '</div>' +
+                row('整理', meta.author) +
+                row('来源', meta.source) +
+                row('格式', meta.format, 'sm-row--muted');
+            }
+            html += '</div>';
             return html + '\n\n' + content.slice(fm[0].length);
           });
         }
@@ -127,6 +136,9 @@
       padding: 2px 8px;
       border-radius: 4px;
       letter-spacing: 1px;
+    }
+    .standard-meta .sm-badge--doc {
+      background: #3b82f6;
     }
     .standard-meta .sm-no {
       font-size: 17px;

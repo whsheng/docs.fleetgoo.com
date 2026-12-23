@@ -9,6 +9,10 @@
 - [使用指南](zh-cn/platform/guide.md): 平台使用指南
 - [常见问题](zh-cn/platform/faq.md): 常见问题解答
 
+## 解决方案
+
+- [独立化部署方案](zh-cn/solutions/independent-deployment.md): 海外商用车辆管理平台独立化部署方案（部署架构、资源配置、实施服务与费用构成，不含具体报价）
+
 ## 技术标准（中文，适合 AI 检索）
 
 - [技术标准总览](zh-cn/dev/standards/README.md): JT/T 道路运输车辆卫星定位系统标准体系一览

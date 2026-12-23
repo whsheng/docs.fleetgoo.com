@@ -6,6 +6,9 @@
     * [使用指南](zh-cn/platform/guide.md)
     * [常见问题](zh-cn/platform/faq.md)
 
+* 解决方案
+    * [独立化部署方案](zh-cn/solutions/independent-deployment.md)
+
 * 产品手册
     * [D501](zh-cn/products/D501.md)
 
